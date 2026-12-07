@@ -23,9 +23,9 @@ Weitere Projekte und detaillierte Informationen zu meinem Werdegang findest du a
 
 # Hello, I'm Timo Böning.
 
-From a trained media designer to a frontend developer. My focus is on clean UI/UX concepts, object-oriented architecture, and building scalable web applications with Angular.
+From a trained media designer to a fullstack developer. My focus is on clean UI/UX concepts, object-oriented architecture, and building scalable web applications with Angular.
 
-## Current Project: OpenEar Alchemist
+## Current Project: Incusync
 I am currently working on the concept for [INCUSYNC](https://github.com/miloo-p/incu-sync.git), a web utility for Equalizer APO. The tool automates the translation of medical audiograms into technical configuration files to calibrate system-wide audio for people with hearing loss. The project is currently in the architecture phase, combining medical data processing with focused UI/UX design.
 
 ## Tech Stack
